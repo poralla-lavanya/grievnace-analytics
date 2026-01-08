@@ -1,0 +1,22 @@
+Start
+  ↓
+Load Grievance Dataset
+  ↓
+Text Preprocessing
+  - Lowercase
+  - Remove punctuation
+  - Tokenization
+  - Stopword removal
+  - Lemmatization
+  ↓
+Create Dictionary & Corpus
+  ↓
+Apply LDA Topic Modeling
+  ↓
+Extract Topics & Keywords
+  ↓
+Visualize Topic Distribution
+  ↓
+Display Results
+  ↓
+End
